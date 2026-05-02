@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Mc Chamo">
+  <rect width="512" height="512" rx="128" fill="#130d09"/>
+  <circle cx="168" cy="148" r="88" fill="#f0b84b" opacity=".92"/>
+  <circle cx="348" cy="364" r="112" fill="#c6532e" opacity=".95"/>
+  <path d="M106 323c18-96 98-158 194-158 90 0 166 58 186 145 6 26-15 50-42 50H146c-25 0-45-13-40-37Z" fill="#fff7ea"/>
+  <text x="256" y="309" text-anchor="middle" fill="#130d09" font-family="Inter, Arial, sans-serif" font-size="132" font-weight="900" letter-spacing="-10">MC</text>
+</svg>

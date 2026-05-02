@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img">
+  <defs><linearGradient id="bun" x1="0" x2="0" y1="82" y2="388"><stop stop-color="#ffc06d"/><stop offset="1" stop-color="#9d4826"/></linearGradient><linearGradient id="che" x1="120" x2="510" y1="246" y2="354"><stop stop-color="#ffdd75"/><stop offset="1" stop-color="#df8a25"/></linearGradient><filter id="shadow"><feDropShadow dx="0" dy="25" stdDeviation="18" flood-color="#1c0c07" flood-opacity=".35"/></filter></defs>
+  <rect width="640" height="480" rx="40" fill="#21130e"/>
+  <path d="M55 385c100-42 161 22 258-14 86-32 171 24 272-28v88H55v-46Z" fill="#f1b64d" opacity=".12"/>
+  <g filter="url(#shadow)">
+    <path d="M139 180c18-77 90-118 181-118 94 0 168 41 181 118 5 31-18 55-49 55H188c-31 0-56-24-49-55Z" fill="url(#bun)"/>
+    <circle cx="245" cy="124" r="7" fill="#ffedc4"/><circle cx="328" cy="99" r="6" fill="#ffedc4"/><circle cx="406" cy="132" r="7" fill="#ffedc4"/>
+    <rect x="132" y="231" width="376" height="52" rx="26" fill="#5b2718"/>
+    <path d="M150 270h348l-36 62-54-43-42 62-59-58-47 56-48-57-44 43-18-65Z" fill="url(#che)"/>
+    <rect x="126" y="310" width="388" height="52" rx="26" fill="#35130d"/>
+    <path d="M151 346h338l-28 51-62-37-36 45-51-44-49 43-44-42-43 33-25-49Z" fill="#f4b642"/>
+    <path d="M178 375h284c25 0 43 20 39 45-6 34-40 58-82 58H221c-42 0-76-24-82-58-4-25 14-45 39-45Z" fill="url(#bun)"/>
+  </g>
+</svg>

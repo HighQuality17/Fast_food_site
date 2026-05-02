@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 760" role="img">
+  <defs>
+    <radialGradient id="heroGlow" cx="47%" cy="40%" r="55%">
+      <stop offset="0" stop-color="#ffe0a1" stop-opacity=".85"/>
+      <stop offset=".52" stop-color="#d86335" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#20120c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plate" x1="160" x2="760" y1="650" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff6e5"/>
+      <stop offset="1" stop-color="#e8d0ac"/>
+    </linearGradient>
+    <linearGradient id="bun" x1="0" x2="0" y1="170" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f7bf73"/>
+      <stop offset=".62" stop-color="#d9833d"/>
+      <stop offset="1" stop-color="#a94f26"/>
+    </linearGradient>
+    <linearGradient id="cheese" x1="210" x2="710" y1="330" y2="438" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffe184"/>
+      <stop offset="1" stop-color="#e39b2e"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="34" stdDeviation="28" flood-color="#2b140a" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect width="920" height="760" fill="none"/>
+  <circle cx="458" cy="374" r="345" fill="url(#heroGlow)"/>
+  <ellipse cx="470" cy="612" rx="338" ry="86" fill="url(#plate)" opacity=".96"/>
+  <ellipse cx="470" cy="612" rx="258" ry="46" fill="#c8975f" opacity=".18"/>
+  <g filter="url(#softShadow)">
+    <path d="M225 312c12-106 120-174 241-174 125 0 236 68 249 174 3 28-19 52-48 52H273c-29 0-51-24-48-52Z" fill="url(#bun)"/>
+    <circle cx="348" cy="226" r="8" fill="#ffecc2" opacity=".85"/>
+    <circle cx="448" cy="196" r="7" fill="#ffecc2" opacity=".8"/>
+    <circle cx="558" cy="234" r="8" fill="#ffecc2" opacity=".75"/>
+    <path d="M204 371c46-32 82 24 134-5 46-25 84 28 133 0 46-27 88 23 138 0 42-20 72 4 110 19-16 36-46 56-88 56H278c-39 0-66-25-74-70Z" fill="#718a43"/>
+    <path d="M242 399h460l-38 92-72-56-54 86-75-82-68 75-63-78-60 52-30-89Z" fill="url(#cheese)"/>
+    <rect x="220" y="431" width="500" height="86" rx="43" fill="#5a2618"/>
+    <path d="M246 446c82 28 196 33 444 4 18 10 29 25 29 42 0 24-20 43-43 43H264c-24 0-43-19-43-43 0-20 9-36 25-46Z" fill="#31130e" opacity=".5"/>
+    <path d="M263 511h412c27 0 47 22 43 49-5 38-43 68-90 68H311c-47 0-85-30-90-68-4-27 15-49 42-49Z" fill="url(#bun)"/>
+  </g>
+  <g transform="translate(95 460) rotate(-8)">
+    <path d="M49 102h110l-18 102H67L49 102Z" fill="#b84627"/>
+    <rect x="66" y="10" width="17" height="122" rx="8" fill="#f4bc4f"/>
+    <rect x="96" y="0" width="17" height="130" rx="8" fill="#ffd36f"/>
+    <rect x="127" y="20" width="17" height="112" rx="8" fill="#e89e38"/>
+  </g>
+  <g transform="translate(690 406) rotate(8)">
+    <path d="M32 66h96l-15 150H47L32 66Z" fill="#f4ead7"/>
+    <path d="M42 96h76l-10 92H52L42 96Z" fill="#d9a86d"/>
+    <rect x="53" y="20" width="54" height="54" rx="18" fill="#fff8ec"/>
+    <path d="M68 20 58 0h45L92 20H68Z" fill="#cf5a31"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img">
+  <defs><linearGradient id="box" x1="210" x2="430" y1="184" y2="430"><stop stop-color="#d95c32"/><stop offset="1" stop-color="#8f321e"/></linearGradient><filter id="sh"><feDropShadow dx="0" dy="26" stdDeviation="20" flood-color="#1c0d08" flood-opacity=".34"/></filter></defs>
+  <rect width="640" height="480" rx="40" fill="#22130e"/>
+  <circle cx="320" cy="240" r="176" fill="#f0b146" opacity=".13"/>
+  <g filter="url(#sh)">
+    <rect x="198" y="60" width="28" height="250" rx="14" fill="#f1ad3f" transform="rotate(-12 212 185)"/>
+    <rect x="250" y="42" width="28" height="265" rx="14" fill="#ffd06f" transform="rotate(-6 264 174)"/>
+    <rect x="306" y="52" width="28" height="260" rx="14" fill="#f4bd52"/>
+    <rect x="360" y="42" width="28" height="267" rx="14" fill="#ffd777" transform="rotate(7 374 175)"/>
+    <rect x="414" y="64" width="28" height="242" rx="14" fill="#e8a037" transform="rotate(13 428 185)"/>
+    <path d="M176 194h288l-43 234H219l-43-234Z" fill="url(#box)"/>
+    <path d="M202 220h236l-22 68H224l-22-68Z" fill="#f5c65f" opacity=".95"/>
+    <circle cx="260" cy="250" r="12" fill="#fff4d8"/><circle cx="334" cy="265" r="13" fill="#fff4d8"/><circle cx="382" cy="239" r="10" fill="#fff4d8"/>
+    <path d="M231 331c34-22 65 18 99-2 34-20 61 12 84 4" fill="none" stroke="#ffda7c" stroke-width="16" stroke-linecap="round"/>
+  </g>
+</svg>
